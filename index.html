@@ -648,8 +648,8 @@ function restFor(ex,s){ if(REST[ex.id]!=null) return REST[ex.id]; if(s&&s.ex.som
 function restInSuperset(ex,s){ if(!ex.ss) return restFor(ex,s); return ex.id==='bench'?60:15; } // A→B short; B→A is the real rest // A → B inside a superset: bench gets a real minute, arm pairs go straight on
 function fmtRest(n){ return n>=60?`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`:`${n} s`; }
 let rt={end:0,iv:null,next:'',lock:null,ac:null};
-function audio(){ try{ if(!rt.ac){ rt.ac=new (window.AudioContext||window.webkitAudioContext)(); try{ if(navigator.audioSession) navigator.audioSession.type='playback'; }catch(e){} } if(rt.ac.state==='suspended') rt.ac.resume(); }catch(e){} return rt.ac; }
-addEventListener('touchstart',()=>audio(),{passive:true,once:true}); addEventListener('click',()=>audio(),{once:true});
+function audio(){ try{ if(!rt.ac){ rt.ac=new (window.AudioContext||window.webkitAudioContext)(); try{ if(navigator.audioSession) navigator.audioSession.type='ambient'; }catch(e){} } if(rt.ac.state==='suspended') rt.ac.resume(); }catch(e){} return rt.ac; }
+try{ if(navigator.audioSession) navigator.audioSession.type='ambient'; }catch(e){} // mix with Spotify, never pause it
 function beep(){ const ac=audio(); if(!ac) return; [0,0.35,0.7].forEach((d,i)=>{ const o=ac.createOscillator(), g=ac.createGain(); o.frequency.value=i===2?1320:880; g.gain.setValueAtTime(0.0001,ac.currentTime+d); g.gain.exponentialRampToValueAtTime(0.6,ac.currentTime+d+0.02); g.gain.exponentialRampToValueAtTime(0.0001,ac.currentTime+d+0.28); o.connect(g).connect(ac.destination); o.start(ac.currentTime+d); o.stop(ac.currentTime+d+0.3); }); }
 async function wake(on){ try{ if(on&&!rt.lock&&navigator.wakeLock) rt.lock=await navigator.wakeLock.request('screen'); if(!on&&rt.lock){ await rt.lock.release(); rt.lock=null; } }catch(e){} }
 function startRest(sec,next){ if(!sec) return; audio(); rt.end=Date.now()+sec*1000; rt.next=next; wake(true); const el=$('rest'); el.classList.add('on'); el.classList.remove('go'); clearInterval(rt.iv); tickRest(); rt.iv=setInterval(tickRest,250); }
@@ -909,7 +909,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-11-30.3';
+const APP_V='2026-11-30.4';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
