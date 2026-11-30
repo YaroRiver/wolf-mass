@@ -645,7 +645,7 @@ let selDate = new Date();
 let sidNow=null;
 const REST={spwu:90,spush:150,spull:120,ergwb:180,pullup:150,bench:60,lpress:120,bss:120,lunge:120,sumo:120,incdb:120,dips:120,pulldn:90,oarow:90,csrow:90};
 function restFor(ex,s){ if(REST[ex.id]!=null) return REST[ex.id]; if(s&&s.ex.some(e=>e.ss===ex.id)) return 90; return ex.t==='main'?120:75; }
-function restInSuperset(ex,s){ return ex.id==='bench'?60:15; } // A → B inside a superset: bench gets a real minute, arm pairs go straight on
+function restInSuperset(ex,s){ if(!ex.ss) return restFor(ex,s); return ex.id==='bench'?60:15; } // A→B short; B→A is the real rest // A → B inside a superset: bench gets a real minute, arm pairs go straight on
 function fmtRest(n){ return n>=60?`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`:`${n} s`; }
 let rt={end:0,iv:null,next:'',lock:null,ac:null};
 function audio(){ try{ if(!rt.ac){ rt.ac=new (window.AudioContext||window.webkitAudioContext)(); try{ if(navigator.audioSession) navigator.audioSession.type='playback'; }catch(e){} } if(rt.ac.state==='suspended') rt.ac.resume(); }catch(e){} return rt.ac; }
@@ -909,7 +909,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-11-30.2';
+const APP_V='2026-11-30.3';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
