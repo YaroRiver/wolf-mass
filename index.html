@@ -594,7 +594,7 @@ function hint(ex,p,before){
   const top=done.length>=Math.min(p.s,last.sets.length) && done.every(x=>+x.r>=p.r[1]);
   const step=ex.t==='main'?(/DB|dumbbell/i.test(ex.n)?2:2.5):1;
   if (top && w) return {cls:'',txt:`${fmt(parse(last.date))}: ${w} kg, every set at the top. Go to ${+(w+step).toFixed(1)} kg.`};
-  return {cls:'hold',txt:`${fmt(parse(last.date))}: ${done.map(x=>`${x.w||'?'} × ${x.r}`).join(', ')}. Same load, beat the reps.`};
+  return {cls:'hold',txt:`${fmt(parse(last.date))}: ${done.map(x=>`${x.w||'?'} × ${x.r}`).join(', ')}. Today: ${done[0].w||'?'} kg again, aim for more reps.`};
 }
 
 /* hero + numbers */
@@ -909,7 +909,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-11-30.1';
+const APP_V='2026-11-30.2';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
