@@ -563,7 +563,10 @@ const S = {
   ]}
 };
 const DAYS = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-const sessionFor = (dow,wk) => ['lower','upperA','engine','upperB',null,(wk%2?'hyroxA':'hyroxB'),null][dow];
+// Day swaps (calves sore after W1 Saturday sleds): W2 runs Upper A, Lower, Upper B, Engine test.
+const SWAP = { '2026-11-30':'upperA', '2026-12-01':'lower', '2026-12-02':'upperB', '2026-12-03':'engine' };
+const sessionBase = (dow,wk) => ['lower','upperA','engine','upperB',null,(wk%2?'hyroxA':'hyroxB'),null][dow];
+const sessionFor = (dow,wk) => { const k=iso(new Date(START.getTime()+((wk-1)*7+dow)*DAY)); return k in SWAP ? SWAP[k] : sessionBase(dow,wk); };
 
 function prescribe(ex,wk){
   let s=ex.s, r=ex.r.slice(), rir=ex.rir, note=ex.note||'';
@@ -906,7 +909,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-11-28.4';
+const APP_V='2026-11-30.1';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
