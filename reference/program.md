@@ -32,7 +32,7 @@ Weekly direct sets from W3: back 13 · chest 13 (6 upper, 6 mid, 1 dips) · quad
 3. Weighted pull-up 4 × 5–8 · 1–2 RIR · +20 kg (+1 set from W4)
 4. Chest-supported row 3 × 8–12 · 1–2 RIR (+1 set W8 if recovering)
 5. Incline DB fly 30° 2 × 10–15 · 1 RIR (landmine press as a swap)
-6. EZ preacher curl 3 × 8–12 + overhead cable triceps extension 3 × 8–12 (superset) · 1 RIR (extension +1 set W7)
+6. Cable curl, straight bar, low pulley 3 × 10–15 + overhead cable triceps extension 3 × 8–12 (superset) · 1 RIR (extension +1 set W7)
 
 ### Engine (Wed)
 - W1: arm/delt block only, optional. W2: one BikeErg 4 × 4 test for baseline watts.

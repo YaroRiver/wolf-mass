@@ -528,7 +528,7 @@ const S = {
     {id:'pullup',n:'Weighted pull-up',s:4,r:[5,8],rir:'1–2',t:'main',load:'+20 kg',inc:{4:1},note:'Clean reps only. Target +25 kg for 6.'},
     {id:'csrow',n:'Chest-supported row',s:3,r:[8,12],rir:'1–2',t:'main',inc:{8:1},note:'Mid back with the spine unloaded.'},
     {id:'lthfly',n:'Incline DB fly, 30°',s:2,r:[10,15],rir:'1',t:'iso',note:'Upper chest. Slight elbow bend, lower slowly into a deep stretch, bring the dumbbells up and slightly inward. Landmine press works as a swap.'},
-    {id:'ezcurl',n:'EZ preacher curl',ss:'ohext',sn:'Curl',s:3,r:[8,12],rir:'1',t:'arm',note:'Superset with the overhead extension.'},
+    {id:'cblcurl',n:'Cable curl, straight bar',ss:'ohext',sn:'Curl',s:3,r:[10,15],rir:'1',t:'arm',note:'Low pulley. Take one step back so the cable pulls from in front: the biceps stays loaded at the bottom. Elbows pinned, full stretch, 2 s down. Same stack as the extension: swap bar for rope and go.'},
     {id:'ohext',n:'Overhead cable triceps extension',sn:'Triceps',s:3,r:[8,12],rir:'1',t:'iso',inc:{7:1},note:'The main triceps builder.'}
   ]},
   engine:{ name:'Engine', tag:'VO2 intervals, then 11 sets for arms, delts and abs', stop:'The VO2 part drops when two of the three Wednesday conditions are true. The block below stays.', vo2:true, ex:[
@@ -909,7 +909,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-11-30.4';
+const APP_V='2026-11-30.5';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
