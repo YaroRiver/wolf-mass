@@ -19,3 +19,4 @@ Philosophy: Strength + Hypertrophy First · HYROX Conditioning Second · Running
 - 2026-11-27: Entry shortened to W1 only. W1 data: 4/4 sessions, knee 0–1/10, sleeping HR 57→54, Yaro reports the load as light. W2 runs full sets at written RIR; legs stay 2 RIR (knee + Saturday sled), biceps 2–3 through W2.
 - 2026-11-28: HYROX A rounds raised to 1000 m erg + 50 wall balls (25/25) ×2 = 100 WB, at Yaro's request; race withdrawn, WB capacity proven. Guard: legs heavy Monday morning → trim leg press, keep BSS and lunges.
 - 2026-11-30: Upper A EZ preacher curl → standing cable curl, straight bar (Yaro feels the biceps better, constant tension, no queue, shares the stack with the overhead extension). Stretch kept by stepping back from the pulley. Incline curl on Thu keeps the long-length stimulus.
+- 2026-12-02: Muscle-up block simplified to explosive pull-ups 3×3 as plain set rows, placed first. Yaro found the long instruction unusable mid-session.
