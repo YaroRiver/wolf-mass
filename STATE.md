@@ -35,9 +35,10 @@
 - Knee: no running until physio review. BBJ kept with symptom stop.
 
 ## Slovenia trip (planned 2026-12-03)
-- Fly 27 Dec 2026, return 27 Jan 2027 → W6–W9 and early W10 near Ljutomer (NE Slovenia); car likely.
+- Travel: leave Melbourne Sun 27 Dec evening, land Vienna Tue 29 Dec morning. Leave Vienna Tue 26 Jan midday, back in Melbourne Thu 28 Jan.
+- In Slovenia 29 Dec – 26 Jan (W6 Tue → W10 Tue) near Ljutomer; rental car from Vienna Airport.
 - Gym: Fitnes ekstrem, Ulica dr. Franca Kovačiča 12, Ljutomer (Mon–Sat 6:00–21:30, Sun closed, +386 31 807 224). Backups: Športni center Žibrat; Fitness Center Murska Sobota (daily 5–24).
-- No training 27–28 Dec and 27–29 Jan (travel). Bench 1-RIR check moves W6 → W7.
+- No training 27–29 Dec and 26–28 Jan (travel). Last Melbourne session Sat 26 Dec; first Slovenia session Wed 30 Dec or Thu 31 Dec. Bench 1-RIR check moves W6 → W7.
 - HYROX Saturdays there: sleds replaced (ergs, lunges, wall balls if available) — write before departure.
 - Weekday late-afternoon constraint does not apply during the trip.
 - BikeErg baseline 2026-12-03: 240/219/246/227, avg 233 W, best cadence 93. W3+ target 230 W, damper 3–4.
