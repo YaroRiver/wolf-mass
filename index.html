@@ -532,6 +532,7 @@ const S = {
     {id:'ohext',n:'Overhead cable triceps extension',sn:'Triceps',s:3,r:[8,12],rir:'1',t:'iso',inc:{7:1},note:'The main triceps builder.'}
   ]},
   engine:{ name:'Engine', tag:'VO2 intervals, then 11 sets for arms, delts and abs', stop:'The VO2 part drops when two of the three Wednesday conditions are true. The block below stays.', vo2:true, ex:[
+    {id:'bike4x4',n:'BikeErg 4 × 4 min',s:1,r:[1,1],unit:'',rir:'—',t:'main',note:'Hard: you can say 3–4 words, no more. Same pace all four. After each interval write its average watts; the timer gives 3 min easy pedalling.',steps:[['wu','Warm-up 10 min easy + three 10 s fast','avg W',0],['i1','Interval 1 · 4 min hard','avg W',180],['i2','Interval 2 · 4 min hard','avg W',180],['i3','Interval 3 · 4 min hard','avg W',180],['i4','Interval 4 · 4 min hard','avg W',0]]},
     {id:'hammer',n:'Hammer curl',s:3,r:[10,15],rir:'0–1',t:'arm',note:'Brachialis, for arm thickness.'},
     {id:'latW',n:'Side-lying lateral raise',s:3,r:[12,20],rir:'0–1',t:'iso',note:'Lying on your side on a 30–45° bench, one arm at a time. Heaviest at the bottom, where the delt is stretched. Reps per arm.'},
     {id:'pushd',n:'Cable pushdown',s:2,r:[10,15],rir:'0–1',t:'iso'},
@@ -677,7 +678,7 @@ function renderToday(){
   if (s.vo2){
     const g=gateState();
     h += wk<=2
-      ? `<div class="callout"><strong>BikeErg</strong>${wk===2?'One test today: 4 × 4 min at RPE 8. Log the watts in Engine; they become your baseline.':'Week 1 is the arm and delt block only, and it is optional.'}</div>`
+      ? `<div class="callout"><strong>BikeErg</strong>${wk===2?'Test today. Fill the BikeErg rows below top to bottom.':'Week 1 is the arm and delt block only, and it is optional.'}</div>`
       : `<div class="callout ${g.off?'warn':'good'}"><strong>BikeErg intervals: ${g.off?'off today':'on'}</strong>${wk>=7?(wk%2?'5 × 4 min, 3 min easy between.':'3 series of 13 × 30 s on, 15 s off, 3 min between series.'):'4 × 4 min at RPE 8, 3 min easy between, one watt target for all four.'} Warm up for 10 minutes with three 10-second pickups.</div>`;
   }
   const rowDone=(e,x)=>x&&(e.steps?false:e.fields?x[e.fields[e.fields.length-1][0]]!=null:(x.w!=null&&x.r!=null));
@@ -909,7 +910,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-12-02.1';
+const APP_V='2026-12-03.1';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
