@@ -1,13 +1,13 @@
 # STATE — wolf-mass
 
-**Last verified:** 2026-11-21 (Sat) · pre-block
+**Last verified:** 2026-12-06 (Sun) · W2 close-out
 
 ## Now
 
-- Block week: pre-block · W1 starts Mon 2026-11-23
-- Phase: Entry (W1–W2) · 4 sessions · 3 RIR · isolation −1 set
-- Calories: ~3450 kcal (calibration) · protein 170 g · creatine 5 g
-- Bodyweight start: 84–85 kg (confirm with W1 7-day average)
+- Block week: W3 starts Mon 2026-12-07 · normal day order resumes (W2 swap done)
+- Phase: Full work · 5 sessions · main lifts 1–2 RIR, legs 2, isolation last set 0–1
+- Calories: ~3600 kcal from W3 (+150; W2 avg 85.1, rate ≈ −0.2) · protein 170 g · creatine 5 g
+- W2: 5/5 sessions · BikeErg baseline 233 W · weigh-ins only 3 of 7 days
 
 ## Working loads (start)
 
@@ -28,7 +28,8 @@
 
 - [ ] Book sports physio (knee) — W1–W2
 - [ ] W1 baseline: waist, arms, chest, thigh, photos
-- [ ] W2: BikeErg 4 × 4 baseline watts
+- [x] W2: BikeErg 4 × 4 baseline watts (233 W)
+- [ ] Daily morning weigh-in (W2 had 3 of 7)
 
 ## Flags
 

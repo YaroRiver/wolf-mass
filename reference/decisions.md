@@ -20,3 +20,4 @@ Philosophy: Strength + Hypertrophy First · HYROX Conditioning Second · Running
 - 2026-11-28: HYROX A rounds raised to 1000 m erg + 50 wall balls (25/25) ×2 = 100 WB, at Yaro's request; race withdrawn, WB capacity proven. Guard: legs heavy Monday morning → trim leg press, keep BSS and lunges.
 - 2026-11-30: Upper A EZ preacher curl → standing cable curl, straight bar (Yaro feels the biceps better, constant tension, no queue, shares the stack with the overhead extension). Stretch kept by stepping back from the pulley. Incline curl on Thu keeps the long-length stimulus.
 - 2026-12-02: Muscle-up block simplified to explosive pull-ups 3×3 as plain set rows, placed first. Yaro found the long instruction unusable mid-session.
+- 2026-12-06: W2 close-out calorie call: +150 kcal → ~3600 from W3 (W2 avg 85.1 kg, rate ≈ −0.2 kg/wk; logged intake below target).
