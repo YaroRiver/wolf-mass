@@ -6,7 +6,7 @@
 
 - Block week: W3 starts Mon 2026-12-07 · normal day order resumes (W2 swap done)
 - Phase: Full work · 5 sessions · main lifts 1–2 RIR, legs 2, isolation last set 0–1
-- Calories: ~3600 kcal from W3 (+150; W2 avg 85.1, rate ≈ −0.2) · protein 170 g · creatine 5 g
+- Calories: ~3600 kcal from W3 (+150; W2 avg 85.3, rate ≈ 0) · protein 170 g · creatine 5 g
 - W2: 5/5 sessions · BikeErg baseline 233 W · weigh-ins only 3 of 7 days
 
 ## Working loads (start)

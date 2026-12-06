@@ -3,6 +3,6 @@
 | Week | Dates | 7d avg kg | Rate kg/wk | Waist cm | Calorie call | Notes |
 |---|---|---|---|---|---|---|
 | W1 | 23–29 Nov | 85.3 (1 weigh-in) | — | — | calibration 3450 | one weigh-in only |
-| W2 | 30 Nov–6 Dec | 85.1 (3 weigh-ins: 86.0, 84.8, 84.5) | ≈ −0.2 | — | +150 → ~3600 from W3 | rate < 0.15; intake below target on logged days |
+| W2 | 30 Nov–6 Dec | 85.3 (3 weigh-ins: 86.0, 84.8, 85.0) | ≈ 0 | — | +150 → ~3600 from W3 | rate < 0.15; intake below target on logged days |
 
 - 2026-11-29 (W1 Sun): 85.3 kg, morning, scale (BIA: body fat 13.3 %, fat-free mass 74.0 kg, visceral 5, BMR 1954). First weigh-in of the block. BIA fat % is a trend reference only.
