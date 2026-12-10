@@ -539,7 +539,7 @@ const S = {
     {id:'crunch',n:'Cable crunch',s:3,r:[10,15],rir:'1',t:'iso'}
   ]},
   upperB:{ name:'Upper B', tag:'21 sets, upper chest first', stop:'Elbow pain: one biceps set less a week, and preacher curl becomes hammer curl.', ex:[
-    {id:'muskill',n:'Explosive pull-up to chest',s:3,r:[3,3],rir:'—',t:'main',note:'First, before the press. Bar to mid-chest or lower. Rest 1:30.'},
+    {id:'muskill',n:'Explosive pull-up to chest',s:3,r:[3,3],rir:'—',fields:[['r','reps']],t:'main',note:'First, before the press. Bar to mid-chest or lower. Rest 1:30.'},
     {id:'incdb',n:'Incline DB press, 30°',s:4,r:[8,12],rir:'1–2',t:'main',note:'First, while you are fresh. Upper chest.'},
     {id:'pulldn',n:'Lat pulldown, neutral grip',s:3,r:[8,12],rir:'1',t:'main',inc:{4:1},note:'Full stretch at the top.'},
     {id:'oarow',n:'One-arm DB row',s:3,r:[8,12],rir:'1–2',t:'main',load:'35 kg',inc:{8:1},note:'Reps per arm. Target 45 kg.'},
@@ -910,7 +910,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-12-03.1';
+const APP_V='2026-12-10.1';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).
