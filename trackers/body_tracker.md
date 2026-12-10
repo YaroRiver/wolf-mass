@@ -6,3 +6,10 @@
 | W2 | 30 Nov–6 Dec | 85.3 (3 weigh-ins: 86.0, 84.8, 85.0) | ≈ 0 | — | +150 → ~3600 from W3 | rate < 0.15; intake below target on logged days |
 
 - 2026-11-29 (W1 Sun): 85.3 kg, morning, scale (BIA: body fat 13.3 %, fat-free mass 74.0 kg, visceral 5, BMR 1954). First weigh-in of the block. BIA fat % is a trend reference only.
+
+## Baseline measurements — 2026-12-11 (W3 Fri, morning, fasted)
+| Weight | Waist (navel) | Chest | Glutes | Thigh | Biceps (relaxed, arm straight) |
+|---|---|---|---|---|---|
+| 86.0 kg | 84 cm | 104 cm | 102 cm | 57 cm | 31 cm |
+
+- Waist ceiling for the block: 86 cm (+2 cm). Re-measure every Sunday morning, same conditions.

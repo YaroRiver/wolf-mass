@@ -27,7 +27,7 @@
 - [x] App: show supersets as one block with interleaved set rows (bench 1 → lateral 1 → bench 2…), label "Superset" on both exercises. Do after a session, never mid-workout.
 
 - [ ] Book sports physio (knee) — W1–W2
-- [ ] W1 baseline: waist, arms, chest, thigh, photos
+- [x] Baseline measurements 2026-12-11 (waist 84, chest 104, glutes 102, thigh 57, biceps 31). Photos still to take.
 - [x] W2: BikeErg 4 × 4 baseline watts (233 W)
 - [ ] Daily morning weigh-in (W2 had 3 of 7)
 
