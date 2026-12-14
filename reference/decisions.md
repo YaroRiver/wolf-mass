@@ -21,3 +21,4 @@ Philosophy: Strength + Hypertrophy First · HYROX Conditioning Second · Running
 - 2026-11-30: Upper A EZ preacher curl → standing cable curl, straight bar (Yaro feels the biceps better, constant tension, no queue, shares the stack with the overhead extension). Stretch kept by stepping back from the pulley. Incline curl on Thu keeps the long-length stimulus.
 - 2026-12-02: Muscle-up block simplified to explosive pull-ups 3×3 as plain set rows, placed first. Yaro found the long instruction unusable mid-session.
 - 2026-12-06: W2 close-out calorie call: +150 kcal → ~3600 from W3 (W2 avg 85.1 kg, rate ≈ −0.2 kg/wk; logged intake below target).
+- 2026-12-14: W3 close-out: avg 85.9 kg, +0.6 kg/wk. Calories held at ~3600 for W4 (jump is the first week of higher intake). W4 decides with two weeks of the new intake. W6 deload coincides with travel to Slovenia.
