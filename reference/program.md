@@ -45,9 +45,9 @@ Weekly direct sets from W3: back 13 · chest 13 (6 upper, 6 mid, 1 dips) · quad
 0. Explosive pull-up to chest · 3×3 · first, before the press · rest 1:30 · bar to mid-chest or lower (negatives return once pulls reach the lower chest)
 1. Incline DB press 30° 4 × 8–12 · 1–2 RIR · first
 2. Lat pulldown neutral 3 × 8–12 · 1 RIR (+1 set from W4)
-3. One-arm DB row 3 × 8–12 / arm · 1–2 RIR · 35 → 45 kg (+1 set W8 if recovering)
-4. Cable fly / pec deck 2 × 10–15 · 1 RIR
-5. Weighted dips 1 × 6–10 · 1–2 RIR · +20 kg
+3. Weighted dips 1 × 6–10 · 1–2 RIR · +25 kg · rest 3:00 before (moved up 17 Dec)
+4. One-arm DB row 3 × 8–12 / arm · 1–2 RIR · 35 → 45 kg (+1 set W8 if recovering)
+5. Cable fly / pec deck 2 × 10–15 · 1 RIR
 6. Side-lying lateral raise 3 × 12–20 / arm + reverse pec deck 2 × 12–20 (superset) · 0–1 RIR
 7. Incline DB curl 3 × 10–15 · 1 RIR (+1 set W7)
 
