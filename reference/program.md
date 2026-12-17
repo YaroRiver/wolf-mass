@@ -43,6 +43,8 @@ Weekly direct sets from W3: back 13 · chest 13 (6 upper, 6 mid, 1 dips) · quad
 
 ### Upper B (Thu)
 0. Explosive pull-up to chest · 3×3 · first, before the press · rest 1:30 · bar to mid-chest or lower (negatives return once pulls reach the lower chest)
+0b. Low-bar transition drill · 3×3 · bar at chest height, feet on the floor · rest 1:00 (from 24 Dec)
+0c. Straight-bar dip · 2×6–8 · start on top · rest 1:30 (from 24 Dec)
 1. Incline DB press 30° 4 × 8–12 · 1–2 RIR · first
 2. Lat pulldown neutral 3 × 8–12 · 1 RIR (+1 set from W4)
 3. Weighted dips 1 × 6–10 · 1–2 RIR · +25 kg · rest 3:00 before (moved up 17 Dec)

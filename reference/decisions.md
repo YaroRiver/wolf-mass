@@ -23,3 +23,5 @@ Philosophy: Strength + Hypertrophy First · HYROX Conditioning Second · Running
 - 2026-12-06: W2 close-out calorie call: +150 kcal → ~3600 from W3 (W2 avg 85.1 kg, rate ≈ −0.2 kg/wk; logged intake below target).
 - 2026-12-14: W3 close-out: avg 85.9 kg, +0.6 kg/wk. Calories held at ~3600 for W4 (jump is the first week of higher intake). W4 decides with two weeks of the new intake. W6 deload coincides with travel to Slovenia.
 - 2026-12-17: Upper B: weighted dips moved to third (after lat pulldown), 3:00 rest. They stalled at +25 × 7 when done fifth after incline press and fly. Weighted pull-up rest set to 3:00 (Yaro: 2 min is not enough; reps rose 19 → 28 with 3 min).
+
+- 2026-12-17: Muscle-up skill work expanded in Upper B from 24 Dec. After the explosive pulls: low-bar transition drill 3×3 and straight-bar dip 2×6–8. Side video of the explosive pull every 2 weeks to track bar height.
