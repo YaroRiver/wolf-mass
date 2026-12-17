@@ -25,3 +25,4 @@ Philosophy: Strength + Hypertrophy First · HYROX Conditioning Second · Running
 - 2026-12-17: Upper B: weighted dips moved to third (after lat pulldown), 3:00 rest. They stalled at +25 × 7 when done fifth after incline press and fly. Weighted pull-up rest set to 3:00 (Yaro: 2 min is not enough; reps rose 19 → 28 with 3 min).
 
 - 2026-12-17: Muscle-up skill work expanded in Upper B from 24 Dec. After the explosive pulls: low-bar transition drill 3×3 and straight-bar dip 2×6–8. Side video of the explosive pull every 2 weeks to track bar height.
+- 2026-12-17: Weighted V-up (crunchy frog) 3×12–20 at 20 kg added as the last exercise of Upper B. Yaro progressed on it in the HYROX phase (10 → 20 kg, 3×20).

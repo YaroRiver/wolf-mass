@@ -549,7 +549,8 @@ const S = {
     {id:'cfly',n:'Cable fly or pec deck',s:2,r:[10,15],rir:'1',t:'iso',note:'Mid chest.'},
     {id:'latB',n:'Side-lying lateral raise',ss:'rpd',sn:'Lateral',s:3,r:[12,20],rir:'0–1',t:'iso',note:'On a 30–45° bench, one arm at a time. Superset with the reverse pec deck.'},
     {id:'rpd',n:'Reverse pec deck',sn:'Rear delt',s:2,r:[12,20],rir:'0–1',t:'iso'},
-    {id:'inccurl',n:'Incline DB curl',s:3,r:[10,15],rir:'1',t:'arm',inc:{7:1}}
+    {id:'inccurl',n:'Incline DB curl',s:3,r:[10,15],rir:'1',t:'arm',inc:{7:1}},
+    {id:'vup',n:'Weighted V-up (crunchy frog)',s:3,r:[12,20],rir:'1–2',t:'iso',load:'20 kg',note:'Last. Plate overhead, fold arms and legs up together, open out slowly. Rest 1:00.'}
   ]},
   hyroxA:{ name:'Heavy Sleds', tag:'HYROX template A, odd weeks, 45–55 min with warm-up', stop:'The session ends on the written volume. A sled set more than 5 s slower than the first ends the sleds.', knee:true, ex:[
     {id:'spwu',n:'Sled push warm-up',s:2,r:[20,20],unit:'m',rir:'—',t:'main',load:'150 kg, then 200 kg',fields:[['w','kg'],['tm','sec']],note:'After 7 min easy erg. Easy pushes, find your footing.'},
@@ -646,7 +647,7 @@ function renderNums(){
 let selDate = new Date();
 /* rest timer */
 let sidNow=null;
-const REST={muskill:90,mutrans:60,sbdip:90,spwu:90,spush:150,spull:120,ergwb:180,pullup:180,bench:60,lpress:120,bss:120,lunge:120,sumo:120,incdb:120,dips:180,pulldn:90,oarow:90,csrow:90};
+const REST={vup:60,muskill:90,mutrans:60,sbdip:90,spwu:90,spush:150,spull:120,ergwb:180,pullup:180,bench:60,lpress:120,bss:120,lunge:120,sumo:120,incdb:120,dips:180,pulldn:90,oarow:90,csrow:90};
 function restFor(ex,s){ if(REST[ex.id]!=null) return REST[ex.id]; if(s&&s.ex.some(e=>e.ss===ex.id)) return 90; return ex.t==='main'?120:75; }
 function restInSuperset(ex,s){ if(!ex.ss) return restFor(ex,s); return ex.id==='bench'?60:15; } // A→B short; B→A is the real rest // A → B inside a superset: bench gets a real minute, arm pairs go straight on
 function fmtRest(n){ return n>=60?`${Math.floor(n/60)}:${String(n%60).padStart(2,'0')}`:`${n} s`; }
@@ -912,7 +913,7 @@ $('h-refresh').onclick=renderHistory;
 renderHero(); renderNums(); renderToday(); syncBadge(); flush();
 // Self-update: GitHub Pages caches the page for up to 10 minutes. On open and on return, fetch a fresh copy;
 // if its APP_V differs from this one, reload with a cache-busting query.
-const APP_V='2026-12-17.3';
+const APP_V='2026-12-17.4';
 function checkUpdate(){ fetch(location.pathname+'?t='+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(t=>{ const m=t.match(/const APP_V='([^']+)'/); if(m&&m[1]!==APP_V){ const u=new URL(location.href); u.searchParams.set('v',m[1]); location.replace(u.toString()); } }).catch(()=>{}); }
 checkUpdate();
 // Pull down at the very top of the page to reload (works in the home-screen app too).

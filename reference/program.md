@@ -52,6 +52,7 @@ Weekly direct sets from W3: back 13 · chest 13 (6 upper, 6 mid, 1 dips) · quad
 5. Cable fly / pec deck 2 × 10–15 · 1 RIR
 6. Side-lying lateral raise 3 × 12–20 / arm + reverse pec deck 2 × 12–20 (superset) · 0–1 RIR
 7. Incline DB curl 3 × 10–15 · 1 RIR (+1 set W7)
+- Weighted V-up (crunchy frog) · 3×12–20 · 20 kg · last · rest 1:00 (added 17 Dec)
 
 ### HYROX A — Heavy Sleds (odd weeks)
 1. Sled push 4 × 20 m @ 220 kg (higher by feel) · stop sleds if a set is > 5 s slower than set 1
